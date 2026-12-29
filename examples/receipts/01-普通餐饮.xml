@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 合成数据，用于验证同金额不同票号的两张票分别计入。 -->
+<Invoice>
+  <InvoiceNumber>00000000000000000001</InvoiceNumber>
+  <InvoiceDate>2030-06-01</InvoiceDate>
+  <TotalAmtTax>290.00</TotalAmtTax>
+  <Item>餐饮服务</Item>
+</Invoice>

@@ -1,0 +1,172 @@
+/* 地区与报销表单共用一套中性色和强调色，焦点、处理进度和主操作使用同一视觉信号。 */
+QWidget {
+    color: #182c26;
+}
+QWidget#shell, QWidget#formBody, QScrollArea#formScroll {
+    background: #eff4f1;
+}
+QWidget#top, QWidget#bottom, QFrame#card {
+    background: #ffffff;
+}
+QFrame#card {
+    border: 1px solid #d9e5de;
+    border-radius: 17px;
+}
+QFrame#divider {
+    background: #e3ebe6;
+}
+QLabel {
+    background: transparent;
+}
+QLabel#pageTitle {
+    color: #12352b;
+    font-size: 26px;
+    font-weight: 700;
+}
+QLabel#sectionTitle {
+    color: #12352b;
+    font-size: 18px;
+    font-weight: 700;
+}
+QLabel#fieldLabel {
+    color: #253d34;
+    font-size: 13px;
+    font-weight: 600;
+}
+QLabel#muted {
+    color: #52675e;
+    font-size: 13px;
+}
+QLabel#status {
+    color: #41584d;
+    font-size: 13px;
+}
+QFrame#preview {
+    background: #eaf6ef;
+    border: 1px solid #d5e9dc;
+    border-radius: 12px;
+}
+QLabel#previewTitle {
+    color: #155644;
+    font-size: 15px;
+    font-weight: 700;
+}
+QLineEdit, QDateEdit, QComboBox {
+    background: #ffffff;
+    color: #172f26;
+    border: 1px solid #cbdad2;
+    border-radius: 8px;
+    min-height: 22px;
+    padding: 8px 10px;
+    selection-background-color: #2a806b;
+    selection-color: #ffffff;
+}
+QLineEdit:hover, QDateEdit:hover, QComboBox:hover {
+    border: 1px solid #8eab9d;
+}
+QLineEdit:focus, QDateEdit:focus, QComboBox:focus {
+    border: 1px solid #08745c;
+    background: #f8fdfa;
+}
+QLineEdit:disabled, QDateEdit:disabled, QComboBox:disabled {
+    background: #f4f7f5;
+    color: #5b6d63;
+    border-color: #dce6df;
+}
+QDateEdit::drop-down, QComboBox::drop-down {
+    border: 0;
+    width: 24px;
+    margin-right: 4px;
+}
+QDateEdit::down-arrow, QComboBox::down-arrow {
+    image: url("@ASSETS@/chevron.png");
+    width: 12px;
+    height: 12px;
+}
+QComboBox QAbstractItemView {
+    background: #ffffff;
+    border: 1px solid #cbdad2;
+    selection-background-color: #e4f3eb;
+    selection-color: #12352b;
+    padding: 5px;
+}
+QPushButton {
+    font-weight: 600;
+    padding: 8px 14px;
+    min-height: 22px;
+    border: 1px solid #cbdad2;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #2e5144;
+}
+QPushButton:hover {
+    background: #f0f7f2;
+    border-color: #95b3a3;
+}
+QPushButton:pressed {
+    background: #e2f0e7;
+}
+QPushButton:focus {
+    border-color: #08745c;
+}
+QPushButton#primary {
+    color: #ffffff;
+    background: #106953;
+    border-color: #106953;
+}
+QPushButton#primary:hover {
+    background: #095742;
+    border-color: #095742;
+}
+QPushButton#primary:pressed {
+    background: #084637;
+}
+QPushButton#primary:focus {
+    border-color: #032c20;
+}
+QPushButton:disabled, QPushButton#primary:disabled {
+    background: #f2f5f3;
+    border-color: #e0e7e2;
+    color: #647970;
+}
+QCheckBox {
+    spacing: 7px;
+    color: #41584d;
+}
+QCheckBox::indicator {
+    width: 14px;
+    height: 14px;
+    border: 1px solid #9db2a6;
+    border-radius: 4px;
+    background: #ffffff;
+}
+QCheckBox::indicator:checked {
+    border-color: #106953;
+    background: #106953;
+    image: url("@ASSETS@/check.png");
+}
+QScrollBar:vertical {
+    width: 11px;
+    background: #eff4f1;
+    margin: 2px 1px;
+}
+QScrollBar::handle:vertical {
+    background: #aec4b8;
+    min-height: 35px;
+    border-radius: 4px;
+}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    background: transparent;
+}
+QProgressBar {
+    background: #e6eee9;
+    border: 0;
+    border-radius: 2px;
+}
+QProgressBar::chunk {
+    background: #21836a;
+    border-radius: 2px;
+}

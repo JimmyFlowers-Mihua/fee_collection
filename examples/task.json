@@ -1,0 +1,12 @@
+{
+  "city": "示例市",
+  "start": "2030-06-01",
+  "end": "2030-06-03",
+  "people": ["示例甲", "示例乙"],
+  "business_meals": ["00000000000000000003"],
+  "auto_entertainment": false,
+  "paper_taxi": 23.01,
+  "hotel": {"示例甲": 300},
+  "hotel_source": "合成示例住宿记录",
+  "report_variant": "示例"
+}

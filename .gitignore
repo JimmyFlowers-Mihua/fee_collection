@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+input/
+outputs/
+build/
+dist/
+*.local.json
+*.tmp
+# 本机构建产物、编辑锁和运行日志单独保留。
+*.exe
+*.zip
+*.log
+~$*
+.env
+.env.*
